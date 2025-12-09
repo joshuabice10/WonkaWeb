@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-section">
+        <h1 class="form-title">Ticket Entry</h1>
+        <form class="entry-form" onsubmit="event.preventDefault()">
+          <div class="form-group">
+            <label for="entrant-name">Entrant Name</label>
+            <input
+              type="text"
+              id="entrant-name"
+              class="form-input"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="entrant-age">Entrant Age</label>
+            <input
+              type="number"
+              id="entrant-age"
+              class="form-input"
+              placeholder="Enter your age"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="guest-name">Guest Name</label>
+            <input
+              type="text"
+              id="guest-name"
+              class="form-input"
+              placeholder="Enter guest name"
+              required
+            />
+          </div>
+
+          <button type="submit" class="submit-button">Create Ticket</button>
+        </form>
+      </div>
+
+      <div class="tickets-section">
+        <h2 class="section-title">Tickets</h2>
+        <div class="tickets-container"></div>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
